@@ -1,0 +1,102 @@
+[
+  {
+    "description": "Deep pothole outside the primary school gate causing danger to children",
+    "expectedCategory": "Road",
+    "expectedSeverity": "High"
+  },
+  {
+    "description": "Damaged speed breaker near the main junction causing frequent accident scares",
+    "expectedCategory": "Road",
+    "expectedSeverity": "High"
+  },
+  {
+    "description": "Footpath tiles are broken along 4th cross road",
+    "expectedCategory": "Road",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "Small tar crack on the residential lane",
+    "expectedCategory": "Road",
+    "expectedSeverity": "Low"
+  },
+  {
+    "description": "Sewage overflowing right outside the government hospital entrance",
+    "expectedCategory": "Sanitation",
+    "expectedSeverity": "High"
+  },
+  {
+    "description": "Dead animal lying near the market corner creating foul smell",
+    "expectedCategory": "Sanitation",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "Garbage dump overflowing near the bus stop with strong smell",
+    "expectedCategory": "Sanitation",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "Minor waste litter near the park toilet",
+    "expectedCategory": "Sanitation",
+    "expectedSeverity": "Low"
+  },
+  {
+    "description": "Contaminated drinking water supplied to homes with elderly residents",
+    "expectedCategory": "Water",
+    "expectedSeverity": "High"
+  },
+  {
+    "description": "No water supply in block B since yesterday, tanker needed",
+    "expectedCategory": "Water",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "Slight water leak from the street corner pipe",
+    "expectedCategory": "Water",
+    "expectedSeverity": "Low"
+  },
+  {
+    "description": "Main supply pipe burst near the clinic causing urgent flooding",
+    "expectedCategory": "Water",
+    "expectedSeverity": "High"
+  },
+  {
+    "description": "Exposed live electric wire hanging near the children playground, extreme danger",
+    "expectedCategory": "Electricity",
+    "expectedSeverity": "High"
+  },
+  {
+    "description": "Transformer sparking continuously and power outage in the whole street",
+    "expectedCategory": "Electricity",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "Streetlight near house 42 has a minor flicker",
+    "expectedCategory": "Electricity",
+    "expectedSeverity": "Low"
+  },
+  {
+    "description": "Stray cattle blocking the bus shelter all afternoon",
+    "expectedCategory": "Other",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "",
+    "expectedCategory": "Other",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "leak",
+    "expectedCategory": "Water",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "Water pipe leak creating a deep pothole on the main road",
+    "expectedCategory": "Road",
+    "expectedSeverity": "Medium"
+  },
+  {
+    "description": "School hatira raste tumba gundi ide",
+    "expectedCategory": "Road",
+    "expectedSeverity": "High"
+  }
+]
