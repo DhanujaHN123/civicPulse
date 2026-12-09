@@ -1,0 +1,26 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!frontend/.env.local.example
+
+# Next.js generated files
+.next/
+**/.next/
+
+# Build files
+dist/
+build/
+
+# Local demo records and uploaded data
+backend/data/local-complaints.json
+backend/data/uploads/
+
+# Logs
+npm-debug.log*
+/incoming-frontend/
+/incoming-m3/

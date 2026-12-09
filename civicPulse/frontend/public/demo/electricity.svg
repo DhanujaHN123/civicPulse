@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#172554"/><circle cx="650" cy="105" r="49" fill="#fde68a"/>
+  <rect y="355" width="800" height="145" fill="#334155"/><path d="M160 355L258 102l102 253M258 102l-27 253m27-253l27 253M205 228h108m-81-58h55" fill="none" stroke="#cbd5e1" stroke-width="15"/>
+  <path d="M257 101h364" stroke="#94a3b8" stroke-width="6"/><path d="M620 105v122" stroke="#64748b" stroke-width="10"/><path d="M587 228h66l-12 27h-42z" fill="#fbbf24"/>
+  <path d="M620 255v54" stroke="#fef08a" stroke-width="8" stroke-dasharray="10 10"/>
+  <text x="30" y="45" fill="#f8fafc" font-family="Arial,sans-serif" font-size="24" font-weight="700">DEMO ILLUSTRATION · ELECTRICITY</text>
+</svg>
