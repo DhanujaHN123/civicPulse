@@ -1,0 +1,48 @@
+[
+  {
+    "id": "demo-complaint-road",
+    "ticket_id": "CP-2026-00001",
+    "title": "Pothole near the school crossing",
+    "description": "A deep pothole near the school crossing needs repair. Demo record for trying the CivicPulse flow.",
+    "category": "Road",
+    "severity": "High",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "image_url": "/demo/road.svg",
+    "status": "Reported",
+    "upvotes": 2,
+    "created_at": "2026-12-08T08:00:00.000Z",
+    "updated_at": "2026-12-08T08:00:00.000Z"
+  },
+  {
+    "id": "demo-complaint-sanitation",
+    "ticket_id": "CP-2026-00002",
+    "title": "Overflowing public bin",
+    "description": "The public bin on the corner is full and needs collection. Demo record for the category and status filters.",
+    "category": "Sanitation",
+    "severity": "Medium",
+    "lat": 12.975,
+    "lng": 77.6,
+    "image_url": "/demo/sanitation.svg",
+    "status": "In Progress",
+    "upvotes": 1,
+    "created_at": "2026-12-07T08:00:00.000Z",
+    "updated_at": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "id": "demo-complaint-light",
+    "ticket_id": "CP-2026-00003",
+    "title": "Streetlight out at the junction",
+    "description": "The streetlight at the junction is not working after dark. Demo record showing a completed status.",
+    "category": "Electricity",
+    "severity": "Medium",
+    "lat": 12.968,
+    "lng": 77.59,
+    "image_url": "/demo/electricity.svg",
+    "resolution_image_url": "/demo/resolved.svg",
+    "status": "Resolved",
+    "upvotes": 3,
+    "created_at": "2026-12-06T08:00:00.000Z",
+    "updated_at": "2026-12-08T10:00:00.000Z"
+  }
+]
